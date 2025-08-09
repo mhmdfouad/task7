@@ -124,7 +124,7 @@ header .container button {
 
     width: 60%;
     position: absolute;
-    top: -78.5px;
+    top: -87.5px;
     bottom: 0;
 }
 
@@ -644,6 +644,7 @@ header .container button {
     color: #ffffff;
     padding: 1rem;
     border: 2px #ffffff solid;
+    outline: none;
 }
 
 .section-9 .right button {
